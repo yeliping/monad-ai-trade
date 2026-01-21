@@ -8,7 +8,7 @@ export default function SearchAndFilter({
   activeSortTab,
   setActiveSortTab,
 }) {
-  const filters = ['All', 'Meme', 'Creator', 'DeFi', 'Gaming']
+  const filters = ['All', 'Mainstream', 'Meme', 'Creator', 'DeFi', 'Gaming']
   const sortTabs = [
     { id: 'Hot', label: 'Hot', icon: '🔥' },
     { id: 'EndingSoon', label: 'Ending Soon', icon: '⏰' },
